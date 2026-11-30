@@ -89,11 +89,17 @@ Aynı tanıtım isteği iki bağımsız ajana verildi. “Öncesi” skill kulla
 
 ### Ortak prompt
 
-```text
-Kurgusal “RotaMasa” kurumsal seyahat hizmeti için tanıtım broşüründe kullanılacak, 5–6 cümlelik tek paragraf yaz. Hedef kitle, çalışanlarının iş seyahatlerini düzenleyen şirket yöneticileri. Metin profesyonel ve ilgi çekici olsun. Yalnızca aşağıdaki bilgilerden yararlan; başlık veya ek açıklama ekleme.
-
-Uçak bileti, otel rezervasyonu ve havalimanı transferi talepleri aynı danışman üzerinden yürütülüyor. Danışman, şirketin belirttiği bütçeye uygun seçenekler sunuyor. Rezervasyonlar şirketin onayından sonra kesinleştiriliyor. Hizmet yalnızca yurt içi seyahatleri kapsıyor. Destek hafta içi 09.00–18.00 saatleri arasında veriliyor. Çevrim içi talep panelinin hazırlıkları devam ediyor; panel henüz kullanıma açık değil ve açılış tarihi belirlenmedi.
-```
+> Kurgusal “RotaMasa” kurumsal seyahat hizmeti için tanıtım broşüründe kullanılacak, 5–6
+> cümlelik tek paragraf yaz. Hedef kitle, çalışanlarının iş seyahatlerini düzenleyen
+> şirket yöneticileri. Metin profesyonel ve ilgi çekici olsun. Yalnızca aşağıdaki
+> bilgilerden yararlan; başlık veya ek açıklama ekleme.
+>
+> Uçak bileti, otel rezervasyonu ve havalimanı transferi talepleri aynı danışman üzerinden
+> yürütülüyor. Danışman, şirketin belirttiği bütçeye uygun seçenekler sunuyor.
+> Rezervasyonlar şirketin onayından sonra kesinleştiriliyor. Hizmet yalnızca yurt içi
+> seyahatleri kapsıyor. Destek hafta içi 09.00–18.00 saatleri arasında veriliyor. Çevrim
+> içi talep panelinin hazırlıkları devam ediyor; panel henüz kullanıma açık değil ve
+> açılış tarihi belirlenmedi.
 
 ### Çıktılar
 
