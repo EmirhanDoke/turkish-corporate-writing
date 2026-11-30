@@ -63,7 +63,7 @@ Bu örnekte cihaz türlerinin açıkça belirtilmesi istendiği için sıralama 
 
 > Teknik çizime göre metal parça üretimi
 >
-> Müşterinin teknik çizimi doğrultusunda metal parçalar üretilir. Teklif, malzeme ve üretim adedi değerlendirildikten sonra hazırlanır; teslim süresi her iş için ayrı belirlenir.
+> Müşterinin teknik çizimi doğrultusunda metal parçalar üretilir. Teklif, malzeme ve üretim adedi değerlendirildikten sonra hazırlanır. Teslim süresi her iş için ayrı belirlenir.
 
 ## Contrastive Examples
 

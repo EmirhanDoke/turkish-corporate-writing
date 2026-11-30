@@ -35,6 +35,8 @@ Yüklem tekrarının oluşturduğu tekdüzelik, cümlenin işlevine uygun zaman 
 
 ## Çalışma yöntemi
 
+Noktalı virgül, iç virgüllü yapıları ayırma veya tanımlı koşullarda özneyi belirginleştirme amacıyla kullanılır. Kısa bağımsız cümlelerde nokta tercih edilir. Ayrıntılı kurallar ve karşılaştırmalı örnekler `references/kurumsal-dil-bilgisi.md` dosyasının H bölümündedir.
+
 | Yöntem | Skill içindeki işlevi |
 | --- | --- |
 | Progressive Disclosure | Ana dosya çalışma akışını tanımlar; ayrıntılı referanslar ihtiyaç duyulduğunda okunur. |

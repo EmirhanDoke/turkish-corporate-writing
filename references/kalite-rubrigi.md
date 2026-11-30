@@ -46,6 +46,8 @@ Metni ancak aşağıdaki koşulların tamamı sağlandığında sun:
 
 ## Düzeltme döngüsü
 
+Noktalı virgülleri dil bilgisi, yazım ve noktalama ölçütünde kontrol et. Her kullanımda iç virgüllü gruplama, sıralı cümle ayrımı veya tanımlı özne ayrımı gerekçesini ara. Virgülün varlığını tek başına yeterli sayma. Gerekçesiz işareti, gereksiz büyük harfi ve boşluk hatasını düzelt; gerekirse cümleyi noktayla böl. Noktalı virgül kullanılması sıralama istisnası oluşturmaz. Korunan alıntıları, teknik öğeleri ve geçmiş test çıktılarını bu düzeltmenin dışında tut.
+
 Yüklem tekrarını özlülük ve akıcılık ölçütünde değerlendir. Genel işlev, devam eden çalışma ve durum bilgisi aynı kalıba zorlanmışsa cümlelerin işlevine uygun zaman ve yüklem biçimlerini seç. Doğal isim cümlelerinden gerektiğinde yararlan. Aynı ekin tekrarlanması tek başına puan kaybı değildir; doğal tekrarları koru. Yapay çeşitliliğin zaman, anlam veya anlatıcı sesini değiştirmediğini kontrol et.
 
 Sıralamanın kaldırılmış olmasını tek başına yeterli sayma. Yerine gereksiz uzun isim tamlamaları veya iç içe nitelemeler gelmişse özlülük ve akıcılık ölçütünün 4 puan koşulu sağlanmaz. Üst kavramı kısa ve somut tut; gerekirse anlam ilişkisini ve kapsam koşullarını koruyarak cümleyi böl. Kullanıcının cümle sayısı sınırını koru; özellikleri ayrı cümlelerde sıralayarak kuralı aşma.

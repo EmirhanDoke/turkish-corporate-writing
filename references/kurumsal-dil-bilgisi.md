@@ -12,6 +12,7 @@ Kurumsal üslup, emir kipinden açıklayıcı anlatıma geçiş, zaman ve çatı
 - E. Abartılı ve kesin ifadelerden kaçınma
 - F. Gereksiz sıralamadan kaçınma
 - G. Doğal ve doğrudan kurumsal üslup
+- H. Noktalı virgül kullanımı
 - Son dil kontrolü
 
 ## Kurumsal dilin temel özellikleri
@@ -185,7 +186,54 @@ Ardışık cümlelerde aynı yüklem kalıbının oluşturduğu tekdüzeliği az
 
 İlk cümlede kaynakta belli olan özne öne çıkarılır ve olanak anlamı korunur. Son cümlede önemli olan ekranın durumudur; doğal edilgen yapı korunur. Fiil biçimlerine ilişkin karşılaştırmalı örnekler kelime tercihleri referansındadır.
 
+## H. Noktalı virgül kullanımı
+
+Noktalı virgül (;), virgülle ayrılan alt yapıların sınırını belirginleştirir. İşareti yalnızca uzun bir duraklama veya daha kurumsal görünme amacıyla kullanma. Aşağıdaki üç yapıyı esas al.
+
+### Temel kullanımlar
+
+| Kullanım | Uygulama | Kullanıcının verdiği örnek |
+| --- | --- | --- |
+| İçinde virgül bulunan grupları ayırma | Her grubun kendi içindeki unsurlar virgülle ayrılır. Grupların sınırında noktalı virgül kullanılır. | Erkek çocuklara Doğan, Tuğrul, Aslan; kız çocuklara ise İnci, Çiçek, Gönül adları verilir. |
+| İçinde virgül bulunan sıralı cümleleri ayırma | Virgüllerin cümle içindeki göreviyle cümleler arasındaki sınırın karışmasını önler. | Sevinçten, heyecandan içim içime sığmıyor; bağırmak, ağlamak istiyorum. |
+| Özneyi belirginleştirme | İkiden fazla eş değer ögenin virgülle ayrıldığı cümlede özneden sonra kullanılabilir. Bu bir olanaktır, her özneden sonra uygulanacak zorunlu kural değildir. | Yeni başkan; yardımcılarından, danışmanlarından ve müdürlerden rapor istedi. |
+
+### Yazım ve seçim kuralları
+
+- İşareti önceki sözcüğe bitiştir, ardından bir boşluk bırak.
+- Noktalı virgül cümleyi bitirmez. Ardından normal olarak küçük harf kullan. Özel ad veya kısaltma gibi bağımsız bir büyük harf gerekçesi varsa onu koru. İkinci bölümün tam bir yargı olması tek başına büyük harf gerekçesi değildir.
+- Bu üç kullanımda virgülle ayrılmış ögeleri veya alt yapıları belirle. Cümlede herhangi bir virgül bulunması tek başına noktalı virgül gerekçesi değildir. Ondalık sayılardaki virgülleri bu koşulun karşılığı sayma; sırf noktalı virgül kullanabilmek için virgül ekleme.
+- İki kısa cümlenin anlamca ilişkili olması veya ikinci bölümde “ama”, “ancak”, “çünkü” bulunması tek başına kullanım gerekçesi değildir. Bu yazım yaklaşımında yapısal gerekçe yoksa nokta ya da anlamına uygun bir bağlaç seç.
+- Noktalı virgülü açıklama veya liste başlatan iki noktanın yerine kullanma. Basit bir özne–yüklem arasına sırf vurgu amacıyla yerleştirme.
+- Anlatım noktayla iki cümleye ayrıldığında daha açıksa bu seçeneği tercih et. Kullanıcının cümle sayısı sınırını koru; sınırı karşılamak için bağımsız cümleleri noktalı virgülle yığma.
+- Bu örnekler noktalama öğretimi içindir. Tanıtım metnine benzer sıralamalar ekleme. Gereksiz sıralamayı önce sadeleştir; ancak açık bir tam liste talebi veya somut işlevsel gereklilik varsa korunacak gruplarda noktalı virgülü değerlendir.
+- Aynen aktarılacak alıntılara, mevcut etiketlere ve kod ya da veri biçiminin parçası olan işaretlere bu dil kuralını uygulayarak müdahale etme. README'deki geçmiş test çıktıları özgün hâliyle korunur, yeni metinler için doğru kullanım örneği sayılmaz.
+
+### Contrastive Examples — Gerekçesiz kullanımı düzeltme
+
+| Kaçınılan yapı | Tercih edilen yapı | Gerekçe |
+| --- | --- | --- |
+| Panel henüz kullanıma açık değil; hazırlıkları sürüyor. | Panel henüz kullanıma açık değil. Hazırlıkları sürüyor. | İç virgüllü yapı yoktur. İki yargının ilişkili olması yeterli değildir. |
+| Başvuru; alındı. | Başvuru alındı. | Basit özne–yüklem ayrımında gereksizdir. |
+| Zorunlu alanlar şunlardır; ad, soyad, e-posta. | Zorunlu alanlar şunlardır: ad, soyad, e-posta. | Gerekli alan listesini iki nokta başlatır. |
+
+### Few-shot Prompting — Gerekli gruplamayı koruma
+
+**İstek:** Eğitim takvimindeki iki grubun günlerini eksiksiz belirten tek cümle yaz.
+
+**Girdi:** Birinci grubun dersleri pazartesi ve çarşamba. İkinci grubun dersleri salı ve perşembe.
+
+**Nihai çıktı:**
+
+> Birinci grubun dersleri pazartesi, çarşamba; ikinci grubun dersleri salı, perşembe günleri yapılır.
+
+Günlerin gruplara göre eksiksiz belirtilmesi istendiğinden sıralama korunur. Noktalı virgül, kendi içinde virgül bulunan iki grubu ayırır.
+
+Kaynak: [TDK — Noktalama İşaretleri (Açıklamalar)](https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/), “Noktalı Virgül” bölümü ve genel boşluk kuralı. Noktayı tercih etme ve sıralamadan kaçınmayla birlikte uygulama önerileri bu yazım yaklaşımının editoryal tercihleridir.
+
 ## Son dil kontrolü
+
+- Her noktalı virgülün yapısal gerekçesini kontrol et. Kullanım uygunsa boşluğu ve ardından gelen harfi denetle; gerekçe yoksa anlamı koruyan nokta veya bağlaçla düzenle.
 
 - Ardışık yüklemlerin metni tekdüzeleştirip tekdüzeleştirmediğini değerlendir. Zaman seçiminin cümlenin işlevine uygun olduğunu doğrula; sırf çeşitlilik için yapılan değişiklikleri geri al.
 

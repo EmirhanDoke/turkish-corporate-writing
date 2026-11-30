@@ -23,7 +23,7 @@ Modern, sade, ölçülü, saygılı ve güven veren Türkçe kullan. Kurumsallı
 
 | İhtiyaç | Okunacak dosya |
 | --- | --- |
-| Kurumsal dilin özellikleri, emir yerine anlatım tarzı, doğal fiiller, açık özne, zaman ve çatı seçimi | [Kurumsal dil bilgisi](references/kurumsal-dil-bilgisi.md) |
+| Kurumsal dilin özellikleri, emir yerine anlatım tarzı, doğal fiiller, açık özne, zaman ve çatı seçimi; noktalı virgül kullanımı | [Kurumsal dil bilgisi](references/kurumsal-dil-bilgisi.md) |
 | Her tanıtım metni; diğer metinlerde özellik veya işlev sıralaması, üst kavramla anlatım ve dar kapsamlı istisnalar | [Sıralama yoluyla anlatım](references/siralama-yoluyla-anlatim.md) |
 | Web başlığı, ürün sayfası, özellik veya fayda açıklaması | [Web sitesi](references/web-sitesi.md) |
 | Tanışma, bilgilendirme, destek veya takip e-postası | [E-posta](references/e-posta.md) |
@@ -39,6 +39,7 @@ Modern, sade, ölçülü, saygılı ve güven veren Türkçe kullan. Kurumsallı
 ## 3. İlk metni yaz
 
 - Okurun ihtiyacını veya ana bilgiyi başa al. Her cümleye mümkün olduğunca tek ana işlev ver.
+- Noktalı virgülü yalnızca yapısal gerekçesi olduğunda kullan: iç virgüllü grupların veya sıralı cümlelerin ayrılması, ikiden fazla eş değer ögenin virgülle ayrıldığı yapıda öznenin belirginleştirilmesi. Son kullanım zorunlu değildir. Yalnızca iki yargı ilişkili diye noktalı virgül koyma; kısa bağımsız cümlelerde noktayı tercih et. Gerektiğinde kurumsal dil bilgisi referansındaki H bölümünü oku. Bu işaret sıralamadan kaçınma önceliğini aşma veya cümle sayısı sınırını dolanma aracı değildir. Aynen korunacak teknik içerik ve test çıktılarındaki işaretleri değiştirme.
 - Kısa ve orta uzunlukta, doğal cümleler kur. Gereksiz dolgu ifadelerini, tekrarları, argo ve aşırı samimi hitapları çıkar.
 - Ardışık cümlelerde aynı yüklem kalıbının oluşturduğu tekdüzeliği azalt. Genel işlevlerde geniş zamanı, devam eden çalışmalarda şimdiki zamanı kullan. Gerektiğinde doğal isim cümlelerinden yararlan. Çeşitlilik sağlamak uğruna zaman, anlam veya anlatıcı sesini değiştirme; doğal tekrarları zorunlu olarak kaldırma. Tek başına aynı ekin tekrarlanmasını hata sayma.
 - Sıralamayı kaldırırken cümle yapısını ağırlaştırma. Üst kavramı kısa ve somut tut; uzun isim tamlamaları veya iç içe nitelemelerle yeni bir yük oluşturma. Gerektiğinde bilgiyi, anlam ilişkisini ve kapsam koşullarını koruyan iki cümleye böl. Bu bölme, özellikleri ayrı cümlelerde tek tek sayma yoluna dönüşmesin.

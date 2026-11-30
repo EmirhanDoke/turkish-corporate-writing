@@ -61,7 +61,7 @@
 >
 > Merhaba,
 >
-> 12 Mayıs için planlanan teslimatınız, aktarma merkezindeki gecikme nedeniyle ertelendi. Yeni tahmini teslim tarihi 14 Mayıs; bu tarih henüz kesinleşmedi.
+> 12 Mayıs için planlanan teslimatınız, aktarma merkezindeki gecikme nedeniyle ertelendi. Yeni tahmini teslim tarihi 14 Mayıs. Bu tarih henüz kesinleşmedi.
 >
 > Yaşanan gecikme için özür dileriz.
 
