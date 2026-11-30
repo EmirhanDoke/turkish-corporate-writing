@@ -1,1 +1,95 @@
-# turkish-corporate-writing
+# Türkçe Kurumsal Yazım
+
+`turkish-corporate-writing`, Türkçe metinlerin sade, doğal ve profesyonel bir kurumsal üslupla hazırlanması için tasarlanmış bir skill'dir. Yeni metin oluşturma ve mevcut metni düzenleme çalışmalarında, kaynak anlamını koruyan bir yazım süreci tanımlar.
+
+Belirli bir markaya veya sektöre bağlı değildir. Hedef kitlenin bilgi düzeyine ve metnin kullanım amacına göre anlatımı uyarlar. Kurumsal dilin ağır kelimeler ve uzun cümlelerle değil, açık anlam ve tutarlı ifadelerle kurulmasını esas alır.
+
+## Kullanım alanları
+
+| Alan | Kullanım örneği |
+| --- | --- |
+| Web sitesi | Ürün sayfası veya hizmet açıklaması |
+| E-posta | Müşteri bilgilendirmesi veya görüşme talebi |
+| Broşür ve tanıtım afişi | Kısa tanıtım metni |
+| Uygulama arayüzü | İşlem durumunu açıklayan mesaj |
+| Teknik doküman | Sistem davranışının açıklanması |
+| Kullanım kılavuzu | Bir işlemin ön koşullarıyla birlikte anlatılması |
+
+## Temel yazım yaklaşımı
+
+**Anlamın korunması:** Düzenleme sırasında kaynakta bulunan bilgiler ve kapsam sınırları korunur. Yeni özellik veya doğrulanmamış vaat eklenmez. Doğru ve doğal ifadeler yalnızca farklı görünmeleri için yeniden yazılmaz.
+
+**Emir kipi:** Yeni yazılan metinlerde emir kipi yalnızca düğme etiketlerinde kullanılabilir. Diğer metinlerde açıklayıcı anlatım benimsenir. Mevcut bir arayüz adı, emir biçiminde olsa bile açıklama içinde aynen korunur; bu istisna yeni menü veya bağlantı adlarına uygulanmaz.
+
+**Sıralama yoluyla anlatım:** Gereksiz özellik sıralamaları yerine anlamı koruyan ortak kavram veya doğrulanmış amaç tercih edilir. Kapsamın eksiksiz belirtilmesi gereken durumlarda sıralama korunur. Akıcılık uğruna bilgi kaybına veya aşırı genellemeye izin verilmez.
+
+**Teknik içeriğin korunması:** Kodlar ve diğer teknik tanımlayıcılar izinsiz değiştirilmez. Bu koruma mevcut arayüz etiketlerini de kapsar. Zorunluluk bildiren bir ifade, isteğe bağlı öneriye dönüştürülmez.
+
+**Açıklık:** Arayüz açıklamalarında bir öğe yalnızca rengi veya konumuyla tarif edilmez; mevcut adı kullanılır. Olumlu anlatım tercih edilirken hata ve sınırlamalar gizlenmez.
+
+## Çalışma yöntemi
+
+| Yöntem | Skill içindeki işlevi |
+| --- | --- |
+| Progressive Disclosure | Ana dosya çalışma akışını tanımlar; ayrıntılı referanslar ihtiyaç duyulduğunda okunur. |
+| Few-shot Prompting | İlgili kullanım alanından seçilen girdi–çıktı örnekleri anlatıma rehberlik eder. |
+| Contrastive Examples | Kaçınılan ve tercih edilen anlatımlar karşılaştırılır. |
+| Self-Refinement | İlk taslak değerlendirilir; gerekirse en fazla iki düzeltme turu uygulanır. |
+| Rubric-based Evaluation | Nihai metin, tanımlı kalite ölçütlerine göre değerlendirilir. |
+
+Kalite kontrolünde toplam puanın en az **85/100**, her ölçütün en az **3/4** olması gerekir. Doğruluk ile dil bilgisi ölçütleri için **4/4** zorunludur. Bilinen ve düzeltilebilir bir dil hatası, toplam puan yüksek olsa bile geçişi engeller. Kritik hatalar giderilmeden metin onaylanmaz.
+
+Puanlama, modelin editoryal değerlendirmesidir; bağımsız doğrulama veya hatasızlık garantisi değildir. Örnekler de güncel ürün bilgisi olarak kullanılmaz.
+
+## Kullanım örnekleri
+
+Skill'in yüklü olduğu bir ortamda kullanılabilecek örnek istekler:
+
+**Web sitesi metni**
+
+```text
+$turkish-corporate-writing
+Aşağıdaki metin bir ürün sayfasında kullanılacak. Hedef kitle küçük işletme
+yöneticileri. Anlamı koruyan, sade ve kurumsal bir metin hazırlanması isteniyor.
+Metin: [Düzenlenecek metin]
+```
+
+**Arayüz mesajı**
+
+```text
+$turkish-corporate-writing
+Kaydetme isteği zaman aşımına uğradı. İşlemin tamamlanıp tamamlanmadığı
+bilinmiyor. Bu durum için en fazla 150 karakterlik bir açıklama gerekiyor.
+Mevcut düğme adı “Durumu kontrol et”; bu ad değişmeyecek.
+```
+
+**Teknik açıklama**
+
+```text
+$turkish-corporate-writing
+Aşağıdaki teknik açıklamanın dil açısından düzenlenmesi isteniyor.
+Kodlar, parametreler ve birimler aynen korunacak. Kapsamı açıklayan
+listeler eksiksiz kalacak.
+Metin: [Düzenlenecek açıklama]
+```
+
+Varsayılan çıktı, yalnızca nihai metindir. Kullanıcı istemedikçe alternatif sürümler ve değerlendirme puanları gösterilmez. Doğruluğu etkileyen eksik bilgi varsa gerekli kısa soru sorulur. Taslak talebinde görünür yer tutucular kullanılabilir.
+
+## Dosya yapısı
+
+| Dosya | İçerik |
+| --- | --- |
+| [SKILL.md](SKILL.md) | Ana kurallar ve çalışma akışı |
+| [agents/openai.yaml](agents/openai.yaml) | Skill'in görünen adı ve örnek çağrı metni |
+| [kurumsal-dil-bilgisi.md](references/kurumsal-dil-bilgisi.md) | Kurumsal dilin özellikleri ve anlatım biçimleri |
+| [kelime-tercihleri.md](references/kelime-tercihleri.md) | Bağlama göre kelime ve fiil tercihleri |
+| [siralama-yoluyla-anlatim.md](references/siralama-yoluyla-anlatim.md) | Gereksiz sıralamadan kaçınma kuralları ve istisnalar |
+| [kalite-rubrigi.md](references/kalite-rubrigi.md) | Puanlama ve geçiş koşulları |
+| [web-sitesi.md](references/web-sitesi.md) | Web sitesi yazım kuralları ve örnekleri |
+| [e-posta.md](references/e-posta.md) | E-posta yazım kuralları ve örnekleri |
+| [brosur-afis.md](references/brosur-afis.md) | Tanıtım materyallerine yönelik kurallar ve örnekler |
+| [uygulama-arayuzu.md](references/uygulama-arayuzu.md) | Arayüz metinlerine yönelik kurallar ve örnekler |
+| [teknik-dokuman.md](references/teknik-dokuman.md) | Teknik anlatım kuralları ve örnekleri |
+| [kullanim-kilavuzu.md](references/kullanim-kilavuzu.md) | İşlem açıklamaları ve kılavuz örnekleri |
+
+Bu README, skill'in kullanımını açıklar. Çalışma talimatlarının kaynağı `SKILL.md` ve ilgili referans dosyalarıdır.
