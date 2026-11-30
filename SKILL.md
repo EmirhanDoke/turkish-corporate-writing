@@ -7,6 +7,8 @@ description: Türkçe kurumsal metin oluşturur, yeniden yazar, kısaltır ve ü
 
 Modern, sade, ölçülü, saygılı ve güven veren Türkçe kullan. Kurumsallığı ağır kelimelerle değil, açık anlam, tutarlı terimler ve doğrulanabilir bilgilerle kur. Bu yaklaşımı sektör bağımsız uygula; bakım, eğitim, üretim, lojistik, insan kaynakları, turizm, enerji, e-ticaret, gayrimenkul, muhasebe ve kütüphane hizmetleri gibi farklı alanlarda hedef kitleye ve terminolojiye uyum sağla.
 
+**En yüksek yazım önceliği sıralamadan kaçınmaktır.** Özellikle tanıtım metninde kaynakta verilen özellikleri tek tek tekrar etme; ana mesajı anlamı koruyan bir üst kavramla anlat. Kaynak bilgilerinin maddeler hâlinde sunulması, çıktıdaki her unsurun ayrı ayrı belirtilmesini gerektirmez. Kapsamı genişletmeden yapılan bu toplulaştırmayı bilgi kaybı sayma. Sıralama istisnasını yalnızca açık bir eksiksiz liste talebi veya unsur adlarının tek tek bulunmasını zorunlu kılan somut işlevsel gereklilik için uygula. Bu öncelik yeni iddia eklemeye, koşul veya sınırlama gizlemeye izin vermez.
+
 ## 1. İhtiyacı belirle
 
 - Kullanım alanını, hedef kitleyi, metnin amacını, verilen bilgileri ve uzunluk sınırını belirle. Konuşmada bulunan bilgileri tekrar sorma.
@@ -22,7 +24,7 @@ Modern, sade, ölçülü, saygılı ve güven veren Türkçe kullan. Kurumsallı
 | İhtiyaç | Okunacak dosya |
 | --- | --- |
 | Kurumsal dilin özellikleri, emir yerine anlatım tarzı, zaman ve çatı seçimi, fayda odaklı anlatım | [Kurumsal dil bilgisi](references/kurumsal-dil-bilgisi.md) |
-| Özellik veya işlevleri art arda sayan cümleler, üst kavramla anlatım ve sıralama istisnaları | [Sıralama yoluyla anlatım](references/siralama-yoluyla-anlatim.md) |
+| Her tanıtım metni; diğer metinlerde özellik veya işlev sıralaması, üst kavramla anlatım ve dar kapsamlı istisnalar | [Sıralama yoluyla anlatım](references/siralama-yoluyla-anlatim.md) |
 | Web başlığı, ürün sayfası, özellik veya fayda açıklaması | [Web sitesi](references/web-sitesi.md) |
 | Tanışma, bilgilendirme, destek veya takip e-postası | [E-posta](references/e-posta.md) |
 | Broşür, tanıtım afişi, kısa tanıtım veya iletişim alanı | [Broşür ve afiş](references/brosur-afis.md) |
@@ -38,7 +40,7 @@ Modern, sade, ölçülü, saygılı ve güven veren Türkçe kullan. Kurumsallı
 
 - Okurun ihtiyacını veya ana bilgiyi başa al. Her cümleye mümkün olduğunca tek ana işlev ver.
 - Kısa ve orta uzunlukta, doğal cümleler kur. Gereksiz dolgu ifadelerini, tekrarları, argo ve aşırı samimi hitapları çıkar.
-- Gereksiz özellik, işlev veya unsur sıralamasına dayanan anlatımı kullanma. Anlamı koruyan üst kavramla ya da doğrulanmış ortak amaç, fayda, sonuç veya süreç üzerinden anlat. Kapsamın eksiksiz belirtilmesi gereken teknik açıklamalarda, işlem adımlarında ve diğer işlevsel istisnalarda sıralamayı koru. Bilgi kaybına, aşırı genellemeye veya soyut kurumsal klişelere başvurma; her virgülü veya bağlacı otomatik ihlal sayma. Bu tür cümlelerde ilgili sıralama referansını oku.
+- Sıralamasız anlatımı önce kur; ardından diğer üslup tercihlerini uygula. Kaynaktaki özellik adlarını bir tanıtım paragrafına taşımak yerine anlamı koruyan üst kavramı veya doğrulanmış ortak amacı seç. Tanıtım metninde sırf özellikler ya da cihazlar kaynakta açıkça sayılmış diye kapsam istisnasına başvurma. Tam değer kümesi, zorunlu alanlar, işlem sırası veya açık bir liste talebi gibi somut gereklilik varsa yalnızca ilgili ayrıntıyı sıralı koru. Sıralamayı kaldırırken yeni bir işlev ekleme; her virgülü veya bağlacı otomatik ihlal sayma. Tanıtım metinlerinde ve diğer metinlerde sıralama bulunduğunda ilgili referansı oku.
 - Doğal etken anlatımı tercih et; özne önemsizse edilgen anlatımı kullan. Her cümleyi aynı fiille bitirme. Geniş zamanı genel işlevlerde kullan; gerçekleşmiş veya planlanan olayların zamanını değiştirme.
 - Yeni yazılan veya düzenlenmesine izin verilen metinlerde emir kipini yalnızca düğme etiketlerinde kullan. Web sitesi, e-posta, broşür, afiş, arayüz açıklaması, hata ve uyarı mesajı, teknik doküman ve kullanım kılavuzu dahil diğer bütün metinlerde açıklayıcı veya bildirme cümleleri kur. “Lütfen” eklenmesi emir kipini uygun hâle getirmez. “Başlayalım”, “inceleyelim” gibi birlikte eylem çağrılarını da düğme dışındaki metinlerde kullanma. Yeni menü, alan, bağlantı ve QR etiketleri düğme istisnasına girmez.
 - İşlem adımlarını emir vermeden, sorumluyu ve sırayı açık tutarak anlat. Zorunlu koşulları isteğe bağlı önerilere dönüştürme. Metinde anılan mevcut düğme, menü, alan, bağlantı ve diğer arayüz adlarını tırnak içinde aynen koru; bunlardaki emir biçimini üslup ihlali sayma. Çevrelerindeki açıklama cümlesini emir kipinde kurma. Kullanıcı düğmelerde de emir istemiyorsa yeni etiketlerde anlamı açık kalan ad biçimlerini seç; mevcut etiketleri değiştirmek için ayrıca açık yetki gerekir.
@@ -53,7 +55,7 @@ Modern, sade, ölçülü, saygılı ve güven veren Türkçe kullan. Kurumsallı
 
 Bu kontrolü kendi çalışma sürecinde gerçekleştir; taslakları, düşünme sürecini ve puanlama notlarını çıktıya ekleme.
 
-1. İlk metni oluştur.
+1. Ana mesajı sıralamasız bir yapıda oluştur; yalnızca dar kapsamlı istisnaları koru.
 2. Metni dil bilgisi açısından değerlendir.
 3. Anlatım bozukluklarını tespit et.
 4. Kurumsal üsluba aykırı ifadeleri belirle.

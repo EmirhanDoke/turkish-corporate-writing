@@ -7,7 +7,7 @@
 - İletişim bölümünde “İletişim ve ayrıntılı bilgi” gibi tarafsız başlıklar kullan. QR etiketi bağlantının hedefini anlatsın; bağlantının gerçekten açtığı sayfayla uyumlu olsun.
 - Sunulan ve planlanan işlevleri açıkça ayır. Olumlu anlatım uğruna henüz kullanılamayan özelliği kullanılabilir gösterme.
 - Tasarım ölçüsü veya karakter sınırı verilmişse buna uy. Kısa metni sırf alan doldurmak için uzatma.
-- Gereksiz modül ve özellik sıralaması yerine ortak amacı veya doğrulanmış faydayı anlat. Paket içeriği, hizmet kapsamı veya ücret dahilindeki unsurların eksiksiz belirtilmesi gerekiyorsa sıralamayı koru; akıcılık uğruna kapsamı belirsizleştirme.
+- Sıralamadan kaçınmayı en yüksek yazım önceliği olarak uygula; modül ve özellik adlarını saymak yerine ortak amacı veya doğrulanmış faydayı anlat. Yalnızca açıkça istenen tam paket içeriği ya da ücret kapsamını doğru bildirmek için gerekli ayrıntılar gibi somut gerekçelerle dar istisna uygula. Genel bir tanıtım paragrafı talebini eksiksiz özellik listesi talebi sayma.
 
 ## Few-shot Prompting
 

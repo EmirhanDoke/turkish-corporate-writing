@@ -140,7 +140,7 @@ Bu karşılıkları otomatik ikame olarak uygulama. “Etkin”, “kullanıcı 
 
 ## F. Gereksiz sıralamadan kaçınma
 
-Birden fazla özelliği veya işlevi art arda sayan katalog tarzı anlatımdan kaçın. Anlamı koruyan ortak kavramı, doğrulanmış amacı veya sürecin bütününü esas al. Sırf sıralamayı kaldırmak için “kapsamlı yönetim” gibi belirsiz ifadeler ekleme. Önemli ayrıntılar kayboluyorsa veya kapsamın eksiksiz açıklanması gerekiyorsa sıralamayı koru. Ayrıntılı karar kuralları ve karşılaştırmalı örnekler için ana dosyanın yönlendirdiği sıralama referansını kullan.
+Sıralamadan kaçınmayı en yüksek yazım önceliği olarak uygula. Anlamı koruyan ortak kavramı, doğrulanmış amacı veya sürecin bütününü esas al. Tanıtım metninde özellik adlarının üst kavram altında toplanmasını bilgi kaybı sayma; kaynakta geçen bütün adları tekrar etmek zorunlu değildir. Sırf sıralamayı kaldırmak için “kapsamlı yönetim” gibi belirsiz ifadeler ekleme. Yalnızca açık eksiksiz liste talebinde veya somut işlevsel gereklilikte dar istisna uygula. Ayrıntılı karar kuralları ve karşılaştırmalı örnekler için ana dosyanın yönlendirdiği sıralama referansını kullan.
 
 ## Son dil kontrolü
 

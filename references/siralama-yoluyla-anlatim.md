@@ -1,6 +1,6 @@
 # Sıralama yoluyla anlatımdan kaçınma
 
-Gereksiz özellik veya işlev sıralamalarıyla karşılaşıldığında bu referansı kullan. Yeni tanıtım metinlerinde ve mevcut metnin akıcılığı düzenlenirken bu örneklerden yararlan.
+Her tanıtım metnini hazırlamadan önce bu referansı oku. Diğer metinlerde özellik veya işlev sıralaması bulunduğunda da bu kuralları uygula.
 
 ## İçindekiler
 
@@ -17,13 +17,15 @@ Gereksiz özellik veya işlev sıralamalarıyla karşılaşıldığında bu refe
 
 Sıralama yoluyla anlatım (enumeration), bir konuyu açıklarken birden fazla özelliğin, işlevin, unsurun veya işlemin art arda sayılmasıdır. Kapsamı açıkça belirtse de sık kullanıldığında metni mekanik, tekdüze ve katalog benzeri hâle getirebilir.
 
-**Gereksiz sıralamaya dayanan anlatımı kullanma.** Ortak kavramı veya doğrulanmış amacı esas alan, doğal ve akıcı anlatımı tercih et. Kapsamın açık ve eksiksiz belirtilmesinin gerektiği durumlarda sıralamayı koru; bilgi doğruluğunu üslup tercihinin önünde tut.
+**Sıralamadan kaçınma en yüksek yazım önceliğidir.** Tanıtım paragrafını özellik sayımı üzerine kurma. Önce ortak kavramı veya doğrulanmış amacı belirle, ardından bunu açık bir cümleyle anlat. Kaynaktaki özellik adlarının tek tek tekrarlanmamasını, ana mesaj ve gerçek kapsam korunuyorsa bilgi kaybı olarak değerlendirme. Bu özetleme için ayrıntıların başka bir tabloda bulunması şart değildir. Olumsuzlukları, erişim koşullarını ve ürünün kullanılabilirlik durumunu ise koru.
+
+Kaynağın madde madde verilmesi veya “yalnızca bu bilgilerden yararlan” denmesi, her madde içindeki unsur adlarını tek tek yazma talimatı değildir. “Kapsam önemli olabilir” varsayımıyla tanıtım metnindeki sıralamayı meşrulaştırma. Kaynak doğruluğu yeni özellik üretmeyi engeller; anlamı koruyan üst kavramla anlatımı engellemez.
 
 Bu kuralı her virgülü, “ve” bağlacını veya iki ilişkili kavramı otomatik olarak yasaklamak şeklinde yorumlama. Cümledeki saymanın işlevini değerlendir. İşlem adımları, karşılaştırma tabloları ve bu skill'in çalışma talimatları sırf liste biçiminde oldukları için ihlal sayılmaz. Listeyi ayrı kısa cümlelere bölmek, katalog tarzını tek başına gidermez.
 
 ## Yazım kuralları
 
-- Birden fazla işlevin, özelliğin veya unsurun art arda sıralanmasına dayanan anlatımdan mümkün olduğunca kaçın.
+- Birden fazla işlevin, özelliğin veya unsurun art arda sayıldığı anlatımı, tanımlı dar istisna dışında kullanma.
 - Birbiriyle ilişkili unsurları, anlam bütünlüğünü koruyan kapsayıcı kavramlar altında ifade et.
 - İşlevleri ayrı ayrı belirtmek yerine ortak amaçlarını, sağladıkları doğrulanmış faydayı veya ortaya çıkardıkları sonucu açıkla.
 - Sıralamanın kaldırılması nedeniyle bilgi kaybına, anlam değişikliğine veya aşırı genellemeye yol açma.
@@ -45,10 +47,10 @@ Bu kuralı her virgülü, “ve” bağlacını veya iki ilişkili kavramı otom
 
 ## Uygulama kararı
 
-1. Sıralanan unsurların okurun karar vermesi, işlemi tamamlaması veya kapsamı anlaması için tek tek gerekli olup olmadığını belirle.
-2. Gerekliyse sıralamayı koru; uygun yerde tablo veya açık işlem adımları kullan. İstisna gerekçesini çalışma sırasında belirle, kullanıcı istemedikçe metne açıklama olarak ekleme.
-3. Ayrıntılar bağlamda zaten açık ve tekrar edilmeleri gereksizse anlamı koruyan üst kavramı seç. Kaynakta bulunmayan fayda veya sonuç ekleme.
-4. Yeni metni kaynakla karşılaştır. Kapsam, işlem, sorumlu, koşul veya önemli bir ayrıntı değişiyorsa ifadeyi düzelt; güvenilir bir toplulaştırma mümkün değilse kapsam istisnasını uygula.
+1. Önce üst kavramı, ortak amacı veya sürecin bütününü belirleyerek sıralamasız bir taslak kur. Ayrıntıların başka yerde verilmiş olmasını bekleme.
+2. Her unsurun tek tek belirtilmesi açıkça istenmiş mi veya somut bir işlem için zorunlu mu kontrol et. Tam parametre değerleri, zorunlu alan adları, işlem sırası ve kesin erişim kapsamı bu gerekliliğe örnektir; yalnızca genel tanıtım yapılması böyle bir gerekçe değildir.
+3. İstisna gerçekten varsa yalnızca gerekli bölümü tablo, liste veya açık işlem adımlarıyla sun. Tek bir istisnayı bütün paragrafın özellik sayımına dönüşmesi için kullanma. İstisna gerekçesini kullanıcı istemedikçe çıktıya ekleme.
+4. Son metinde ana mesajın ve sınırlamaların korunduğunu doğrula. Üst kavram kaynağı aşıyorsa daha dar bir ifade seç; yeni fayda veya sonuç uydurma. Kaynakta sayılan adlar toplulaştırıldı diye doğrudan sıralamaya geri dönme.
 
 ## Karşılaştırmalı örnekler
 
@@ -193,7 +195,7 @@ Aşağıdaki 12 çift, kullanıcının verdiği örneklerdir. Tercih edilen anla
 
 ## İstisnalar
 
-Bilginin doğruluğu ve kapsamını anlatımın akıcılığından önce tut. Aşağıdaki durumlarda kapsamı eksiksiz vermek için gerekli sıralamaları koru:
+İstisna için açık bir eksiksiz liste talebi veya adların tek tek bulunmasını zorunlu kılan somut gereklilik aranır. “Metin teknik”, “kapsam önemli” veya “kaynakta sıralanmış” açıklamaları tek başına yeterli değildir. Aşağıdaki alanlarda böyle bir gereklilik bulunabilir:
 
 - Teknik dokümantasyon.
 - Kullanım kılavuzları.
@@ -203,7 +205,7 @@ Bilginin doğruluğu ve kapsamını anlatımın akıcılığından önce tut. A�
 - İşlem adımları.
 - Kapsamın eksiksiz belirtilmesi gereken açıklamalar.
 
-Bu başlıkları ilgili türdeki her gereksiz sıralamaya otomatik izin sayma; sıralamanın işlevsel gerekçesini değerlendir. Kullanıcının açıkça istediği liste veya tabloyu anlatı paragrafına dönüştürme. İstisnaların bulunması, skill'in kendiliğinden yeni bir hukuki veya teknik doğrulama görevi üstlenmesi anlamına gelmez.
+Bu başlıkları otomatik muafiyet sayma. Örneğin bir API'nin kabul ettiği bütün değerlerin verilmesi zorunlu olabilir; genel ürün tanıtımında cihaz adlarını tek tek saymak varsayılan olarak zorunlu değildir. Kullanıcının açıkça istediği liste veya tabloyu anlatı paragrafına dönüştürme. İstisnaların bulunması, skill'in kendiliğinden yeni bir hukuki veya teknik doğrulama görevi üstlenmesi anlamına gelmez.
 
 ## Kalite kontrolü
 
@@ -217,4 +219,4 @@ Metni oluşturduktan veya düzenledikten sonra şu sorularla değerlendir:
 - Gereksiz soyutlaştırma veya kurumsal klişe kullanılmış mı?
 - Sıralamanın korunmasını gerektiren işlevsel bir neden bulunuyor mu?
 
-Gereksiz sıralamayı düzelt. Sıralamayı korumak gerekiyorsa bunu üslup hatası sayma. Temel amaç, sıralamayı tamamen ortadan kaldırmak değil, anlamı koruyarak doğal, akıcı, anlaşılır ve profesyonel bir anlatım oluşturmaktır.
+Dar istisnaya dayanmayan sıralamayı diğer üslup düzeltmelerinden önce gider. İstisna gerçekten geçerliyse ilgili listeyi hata sayma. Ana mesajı ve doğruluğu koruyan üst kavramla anlatımı öncelikli sonuç olarak kabul et.

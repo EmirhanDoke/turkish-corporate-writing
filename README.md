@@ -21,7 +21,7 @@ Belirli bir markaya veya sektöre bağlı değildir. Hedef kitlenin bilgi düzey
 
 **Emir kipi:** Yeni yazılan metinlerde emir kipi yalnızca düğme etiketlerinde kullanılabilir. Diğer metinlerde açıklayıcı anlatım benimsenir. Mevcut bir arayüz adı, emir biçiminde olsa bile açıklama içinde aynen korunur; bu istisna yeni menü veya bağlantı adlarına uygulanmaz.
 
-**Sıralama yoluyla anlatım:** Gereksiz özellik sıralamaları yerine anlamı koruyan ortak kavram veya doğrulanmış amaç tercih edilir. Kapsamın eksiksiz belirtilmesi gereken durumlarda sıralama korunur. Akıcılık uğruna bilgi kaybına veya aşırı genellemeye izin verilmez.
+**Sıralama yoluyla anlatım:** Sıralamadan kaçınma en yüksek yazım önceliğidir. Tanıtım metinlerinde kaynak özellikleri tek tek tekrarlanmaz; ana mesaj ortak bir kavramla anlatılır. Yalnızca açık bir eksiksiz liste talebi veya somut işlevsel gereklilik varsa dar kapsamlı istisna uygulanır. Anlamı koruyan toplulaştırma bilgi kaybı sayılmaz; yeni iddia eklenmez ve gerekli koşullar gizlenmez.
 
 **Teknik içeriğin korunması:** Kodlar ve diğer teknik tanımlayıcılar izinsiz değiştirilmez. Bu koruma mevcut arayüz etiketlerini de kapsar. Zorunluluk bildiren bir ifade, isteğe bağlı öneriye dönüştürülmez.
 

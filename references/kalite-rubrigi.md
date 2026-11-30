@@ -6,6 +6,8 @@ Her nihai metni kaynak bilgiler, hedef kitle ve kullanım alanına göre değerl
 
 ## Puanlama
 
+İlk yazım kontrolü sıralamasız anlatımdır. Tanıtım paragrafında kaynak özellikleri tek tek tekrar ediliyorsa ve dar kapsamlı bir istisna yoksa, diğer üslup puanları yüksek olsa da metin geçmez. Anlamı ve koşulları koruyan toplulaştırmayı, unsur adları ayrı ayrı yazılmadığı için doğruluk hatası sayma.
+
 Her ölçüte 0–4 arasında tam sayı ver. Ağırlıklı toplamı `Σ(ağırlık × puan / 4)` formülüyle 100 üzerinden hesapla. Tüm ölçütleri uygula; kanalın ihtiyacına göre yorumla.
 
 | Ölçüt | Ağırlık | 4 puanın koşulu | 2 puanın örneği | 0 puanın örneği |
@@ -28,7 +30,7 @@ Metni ancak aşağıdaki koşulların tamamı sağlandığında sun:
 - Her ölçüt en az **3/4** olsun.
 - Doğruluk ve anlamın korunması **4/4** olsun.
 - Dil bilgisi, yazım ve noktalama **4/4** olsun. Düzenlenebilir metinde tespit edilmiş ve düzeltilebilir bir dil hatası kaldıysa toplam puan yeterli olsa da metni sunma.
-- İşlevsel gerekçesi olmayan unsur veya işlev sıralaması kalmasın. Kapsamı, işlem sırasını veya istenen liste biçimini korumak için gerekli sıralamaları hata sayma; bunların varlığı nedeniyle puan düşürme.
+- En yüksek yazım önceliği olan sıralamadan kaçınma koşulu sağlansın. Kaynakta sıralanan özelliklerin tanıtım metninde aynen sayılması, açık eksiksiz liste talebi veya somut işlem gerekliliği yoksa geçişi engeller. Geçerli dar istisnaları hata sayma.
 - Aşağıdaki kritik hataların hiçbiri bulunmasın.
 
 ## Kritik hatalar: toplam puandan bağımsız olarak düzelt
@@ -44,7 +46,7 @@ Metni ancak aşağıdaki koşulların tamamı sağlandığında sun:
 
 ## Düzeltme döngüsü
 
-Sıralama içeren metinlerde ortak kavramın anlamı ve kapsamı koruyup korumadığını kontrol et. Gereksiz soyutlaştırma veya klişe oluşmuşsa düzelt. Korunması gereken alan, yetki, işlem sırası ya da kapsam listesi varsa istisnayı uygula; bu durum kendi başına kullanıcıya soru sorma veya metni reddetme gerekçesi değildir.
+İlk olarak sıralama içeren anlatımı ortak kavramla yeniden kur. Ayrıntıların başka yerde gösterilmiş olmasını şart koşma. Kaynakta sayılan adların üst kavram altında toplanmasını bilgi kaybıyla karıştırma; gerçek kapsam değişikliği ve koşul kaybını kontrol et. Dar istisnayı yalnızca açık liste talebi veya somut gereklilik için uygula. Bu karar kendi başına kullanıcıya soru sorma gerekçesi değildir.
 
 1. İlk taslağı değerlendir. Geçiş koşulları zaten sağlanıyorsa düzeltme turu başlatmadan nihai metni sun.
 2. Koşullar sağlanmıyorsa birinci düzeltme turunda önce kritik hataları ve bilinen dil hatalarını gider, ardından diğer düşük puanlı ölçütleri iyileştir. Sonucu kaynakla karşılaştır ve yeniden değerlendir.

@@ -6,7 +6,7 @@
 - Başlıkta tek ana fikir, açıklamada bu fikri destekleyen somut işlev kullan. Sloganla açıklama cümlesini aynı bilgiyle doldurma.
 - Düğme etiketleri dışında web sitesinin bütün metinlerinde emir yerine açıklayıcı anlatım kullan. Başlıkları, açıklamaları, form yardım metinlerini ve bağlantı adlarını bu kurala dahil et. Bağlantı adlarında “Ürün bilgileri”, “İletişim” gibi hedefi belirten etiketleri tercih et.
 - Gerçekten desteklenen kapsamı belirt. “Tüm süreçler”, “her ortamda”, “kesintisiz” gibi sınırsız ifadelerden kaçın.
-- Tanıtım gövdesinde gereksiz özellik sıralaması yerine ortak amaç veya işlevi anlat. Uyumluluk ve özellik kapsamının tek tek bilinmesi gerekiyorsa listeyi koru; farklı cihazlardan erişim gibi üst kavramları destek kapsamını belirsizleştirmek için kullanma.
+- Tanıtım gövdesinde en yüksek yazım önceliği sıralamadan kaçınmadır. Kaynakta sayılmış özellikleri veya cihazları tek tek tekrarlamak yerine ortak kavramı kullan; ayrıntıların başka yerde gösterilmesi şart değildir. Yalnızca açıkça istenen destek listesi veya somut uyumluluk gereksinimi varsa ilgili ayrıntıları sıralı koru. Üst kavramı “tüm cihazlar” gibi kapsamı genişleten bir ifadeye dönüştürme.
 
 ## Few-shot Prompting
 
