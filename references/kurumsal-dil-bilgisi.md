@@ -11,6 +11,7 @@ Kurumsal üslup, emir kipinden açıklayıcı anlatıma geçiş, zaman ve çatı
 - D. Olumsuz anlatım yerine faydayı açıklama
 - E. Abartılı ve kesin ifadelerden kaçınma
 - F. Gereksiz sıralamadan kaçınma
+- G. Doğal ve doğrudan kurumsal üslup
 - Son dil kontrolü
 
 ## Kurumsal dilin temel özellikleri
@@ -142,11 +143,34 @@ Bu karşılıkları otomatik ikame olarak uygulama. “Etkin”, “kullanıcı 
 
 Sıralamadan kaçınmayı en yüksek yazım önceliği olarak uygula. Anlamı koruyan ortak kavramı, doğrulanmış amacı veya sürecin bütününü esas al. Tanıtım metninde özellik adlarının üst kavram altında toplanmasını bilgi kaybı sayma; kaynakta geçen bütün adları tekrar etmek zorunlu değildir. Sırf sıralamayı kaldırmak için “kapsamlı yönetim” gibi belirsiz ifadeler ekleme. Yalnızca açık eksiksiz liste talebinde veya somut işlevsel gereklilikte dar istisna uygula. Ayrıntılı karar kuralları ve karşılaştırmalı örnekler için ana dosyanın yönlendirdiği sıralama referansını kullan.
 
+## G. Doğal ve doğrudan kurumsal üslup
+
+Sıralamasız anlatım kurulduktan sonra metni doğal fiillerle sadeleştir. Profesyonel anlatım için “-mektedir”, “-mıştır” veya uzun isim tamlamaları zorunlu değildir. Devam eden işi “sürüyor”, geçmişte gerçekleşen durumu “tamamlandı”, genel işlevi “gösterir” gibi bağlama uygun biçimlerle anlat. Bu ekleri otomatik olarak silme: aktarım, kesinlik veya zaman anlamı değişiyorsa ya da istenen belge üslubu gerektiriyorsa özgün yapıyı koru. Aynen korunacak alıntılar ve mevcut etiketler bu düzenlemenin dışındadır.
+
+İşi kimin yaptığı okurun anlaması için önemliyse ve kaynakta belliyse özneyi açık tut. “Karşılaştırma yapılmasına olanak sağlanır” gibi dolaylı yapıları, uygun bağlamda “Yöneticiler karşılaştırabilir” biçiminde kur. Kaynakta belirtilmeyen bir sorumlu, yetki veya otomasyon ekleme. “Yapabilir” ifadesini “yapar” olarak değiştirerek olanağı gerçekleşen işlem gibi gösterme.
+
+Gereksiz isimleştirmeleri azalt; işlemi bir fiille anlatmak mümkünse “işlemin gerçekleştirilmesinin sağlanması” gibi katmanlı yapılar kurma. Başlıklar, alan adları ve gerekli koşul ifadeleri için isim öbekleri kullanılabilir. Amaç bütün isimleştirmeleri kaldırmak değildir.
+
+Edilgen çatıyı yasaklama. “Başvuru henüz onaylanmadı.” gibi sonucu açıkça anlatan cümleler doğaldır. Art arda edilgen cümleler sorumluyu gizliyor veya anlatımı tekdüzeleştiriyorsa uygun olanları etken kur. Her cümleyi “sağlar”, “destekler” ya da “olanak tanır” ile bitirme; yalnızca çeşitlilik sağlamak için gereksiz eş anlamlı sözcükler kullanma.
+
+### Few-shot Prompting — Doğrudan anlatım
+
+**İstek:** Bir eğitim uygulamasının açıklamasını anlamını koruyarak sadeleştir.
+
+**Girdi:** “Eğitmenlere, öğrencilerin teslim ettiği ödevleri görüntüleme olanağı sunulmaktadır. Yeni değerlendirme ekranının geliştirme çalışmaları sürmektedir. Ekran henüz kullanıma sunulmamıştır.”
+
+**Nihai çıktı:**
+
+> Eğitmenler, öğrencilerin teslim ettiği ödevleri görüntüleyebilir. Yeni değerlendirme ekranının geliştirme çalışmaları sürüyor. Ekran henüz kullanıma sunulmadı.
+
+İlk cümlede kaynakta belli olan özne öne çıkarılır ve olanak anlamı korunur. Son cümlede önemli olan ekranın durumudur; doğal edilgen yapı korunur. Fiil biçimlerine ilişkin karşılaştırmalı örnekler kelime tercihleri referansındadır.
+
 ## Son dil kontrolü
 
 - Yeni yazılan metinde düğme etiketleri dışında emir veya birlikte eylem çağrısı kalıp kalmadığını kontrol et; aynen korunan ad ve alıntıları ihlal sayma.
 - Fayda cümlesinin kaynaktaki işlevi ve kapsamı aşıp aşmadığını değerlendir.
 - Zorunluluk, öneri, olanak ve zaman bilgisinin korunduğunu doğrula.
 - Etken veya edilgen yapının sorumluyu ve işlemi anlaşılır tuttuğundan emin ol.
+- Daha yalın bir fiille aynı anlam verilebiliyorsa gereksiz resmî yapıyı sadeleştir; isimleştirmelerin cümleyi dolaylı hâle getirip getirmediğini kontrol et.
 - Gereksiz sıralamayı anlamı koruyarak düzenle; gerekli kapsam listelerinin genelleştirmeyle kaybolmadığını kontrol et.
 - Metni daha kurumsal göstermek için gereksiz sözcük değişikliği yapma; yalnızca gerekli düzeltmeleri uygula.

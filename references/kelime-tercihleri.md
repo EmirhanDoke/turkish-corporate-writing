@@ -47,6 +47,22 @@ Kullanıcının paylaştığı kelime tercihleri görselindeki karşılıklar a�
 - **Kaydeder / listeler / gösterir / bildirir:** İşlev biliniyorsa soyut fayda fiilleri yerine somut fiili seç.
 - **Yönetilebilir / görüntülenebilir:** Yetki, erişim ve koşulları metnin amacı gerektiriyorsa belirt.
 
+## Doğal fiil biçimleri ve doğrudan anlatım
+
+Bu karşılıkları zaman, kesinlik ve olanak anlamı aynı kaldığında kullan. Resmî bir ekin varlığı tek başına hata değildir; aşağıdaki örnekler olağan bilgilendirme ve tanıtım bağlamındadır. Aynen korunacak metni değiştirme.
+
+| Dolaylı veya gereksiz resmî anlatım | Tercih edilen anlatım | Korunacak anlam |
+| --- | --- | --- |
+| Geliştirme çalışmaları sürmektedir. | Geliştirme çalışmaları sürüyor. | Çalışma devam ediyor. |
+| Portal henüz kullanıma sunulmamıştır. | Portal henüz kullanıma sunulmadı. | Portal mevcut kullanıma açık değil. |
+| Kullanıma sunulma tarihi henüz belirlenmemiştir. | Kullanıma sunulma tarihi henüz belirlenmedi. | Tarih bilinmiyor; yakın zaman vaadi yok. |
+| Sistem, kayıtların listelenmesini sağlamaktadır. | Sistem kayıtları listeler. | Kaynak bunu genel sistem işlevi olarak doğruluyorsa kullan; anlık işlemse “listeliyor” uygundur. |
+| Yöneticilere kayıtları takip etme olanağı sunar. | Yöneticiler kayıtları takip edebilir. | Olanak korunur; takip yapıldığı iddia edilmez. |
+| Kullanıcı tarafından tarih aralığının seçimi yapılır. | Kullanıcı tarih aralığını seçer. | Kaynaktaki sorumlu ve işlem aynıdır. |
+| Yöneticiler, planlanan üretim aşamalarıyla gerçekleşen çalışmaları karşılaştırma olanağına sahiptir. | Yöneticiler, planlanan üretim aşamalarıyla gerçekleşen çalışmaları karşılaştırabilir. | Karşılaştırmanın kapsamı ve yetkili özne korunur. |
+
+“Başvuru henüz onaylanmadı.” gibi doğal edilgen cümleleri yalnızca etken yapmak için değiştirme. “Onaylanabilir” ifadesini “onaylanır” olarak sadeleştirme; bu değişiklik olanağı kesin sonuca dönüştürür.
+
 ## Contrastive Examples
 
 | Zayıf anlatım | Tercih edilen anlatım | Gerekçe |

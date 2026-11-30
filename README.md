@@ -27,6 +27,8 @@ Belirli bir markaya veya sektöre bağlı değildir. Hedef kitlenin bilgi düzey
 
 **Açıklık:** Arayüz açıklamalarında bir öğe yalnızca rengi veya konumuyla tarif edilmez; mevcut adı kullanılır. Olumlu anlatım tercih edilirken hata ve sınırlamalar gizlenmez.
 
+**Doğal üslup:** Gereksiz resmî fiil biçimleri ve dolaylı isimleştirmeler sadeleştirilir. “Çalışmalar sürmektedir” yerine “Çalışmalar sürüyor” gibi doğal ifadeler tercih edilir. İşi yapan önemliyse ve kaynakta belliyse özne açıkça belirtilir; doğal edilgen anlatım korunur. Sadeleştirme sırasında zaman ve olanak anlamı değişmez. Bu özellikler son kalite kontrolünde de değerlendirilir.
+
 ## Çalışma yöntemi
 
 | Yöntem | Skill içindeki işlevi |

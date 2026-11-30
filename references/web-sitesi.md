@@ -4,6 +4,7 @@
 
 - İlk bölümde ürünün kime, hangi iş için hizmet ettiğini açıkla. Teknik mimari yerine kullanıcının yaptığı işi anlat.
 - Başlıkta tek ana fikir, açıklamada bu fikri destekleyen somut işlev kullan. Sloganla açıklama cümlesini aynı bilgiyle doldurma.
+- Tanıtımı doğal fiillerle kur: devam eden geliştirmeyi “sürüyor”, henüz sunulmayan özelliği “sunulmadı” biçiminde anlat. Kaynakta bilinen kullanıcı eylemini “takip etme olanağı sunar” yerine “Yöneticiler takip edebilir” gibi doğrudan ifade et. Özne ve olanak anlamını koru; her cümleyi etkenleştirme veya aynı yüklemle bitirme.
 - Düğme etiketleri dışında web sitesinin bütün metinlerinde emir yerine açıklayıcı anlatım kullan. Başlıkları, açıklamaları, form yardım metinlerini ve bağlantı adlarını bu kurala dahil et. Bağlantı adlarında “Ürün bilgileri”, “İletişim” gibi hedefi belirten etiketleri tercih et.
 - Gerçekten desteklenen kapsamı belirt. “Tüm süreçler”, “her ortamda”, “kesintisiz” gibi sınırsız ifadelerden kaçın.
 - Tanıtım gövdesinde en yüksek yazım önceliği sıralamadan kaçınmadır. Kaynakta sayılmış özellikleri veya cihazları tek tek tekrarlamak yerine ortak kavramı kullan; ayrıntıların başka yerde gösterilmesi şart değildir. Yalnızca açıkça istenen destek listesi veya somut uyumluluk gereksinimi varsa ilgili ayrıntıları sıralı koru. Üst kavramı “tüm cihazlar” gibi kapsamı genişleten bir ifadeye dönüştürme.

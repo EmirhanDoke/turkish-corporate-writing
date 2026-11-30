@@ -23,7 +23,7 @@ Modern, sade, ölçülü, saygılı ve güven veren Türkçe kullan. Kurumsallı
 
 | İhtiyaç | Okunacak dosya |
 | --- | --- |
-| Kurumsal dilin özellikleri, emir yerine anlatım tarzı, zaman ve çatı seçimi, fayda odaklı anlatım | [Kurumsal dil bilgisi](references/kurumsal-dil-bilgisi.md) |
+| Kurumsal dilin özellikleri, emir yerine anlatım tarzı, doğal fiiller, açık özne, zaman ve çatı seçimi | [Kurumsal dil bilgisi](references/kurumsal-dil-bilgisi.md) |
 | Her tanıtım metni; diğer metinlerde özellik veya işlev sıralaması, üst kavramla anlatım ve dar kapsamlı istisnalar | [Sıralama yoluyla anlatım](references/siralama-yoluyla-anlatim.md) |
 | Web başlığı, ürün sayfası, özellik veya fayda açıklaması | [Web sitesi](references/web-sitesi.md) |
 | Tanışma, bilgilendirme, destek veya takip e-postası | [E-posta](references/e-posta.md) |
@@ -41,7 +41,8 @@ Modern, sade, ölçülü, saygılı ve güven veren Türkçe kullan. Kurumsallı
 - Okurun ihtiyacını veya ana bilgiyi başa al. Her cümleye mümkün olduğunca tek ana işlev ver.
 - Kısa ve orta uzunlukta, doğal cümleler kur. Gereksiz dolgu ifadelerini, tekrarları, argo ve aşırı samimi hitapları çıkar.
 - Sıralamasız anlatımı önce kur; ardından diğer üslup tercihlerini uygula. Kaynaktaki özellik adlarını bir tanıtım paragrafına taşımak yerine anlamı koruyan üst kavramı veya doğrulanmış ortak amacı seç. Tanıtım metninde sırf özellikler ya da cihazlar kaynakta açıkça sayılmış diye kapsam istisnasına başvurma. Tam değer kümesi, zorunlu alanlar, işlem sırası veya açık bir liste talebi gibi somut gereklilik varsa yalnızca ilgili ayrıntıyı sıralı koru. Sıralamayı kaldırırken yeni bir işlev ekleme; her virgülü veya bağlacı otomatik ihlal sayma. Tanıtım metinlerinde ve diğer metinlerde sıralama bulunduğunda ilgili referansı oku.
-- Doğal etken anlatımı tercih et; özne önemsizse edilgen anlatımı kullan. Her cümleyi aynı fiille bitirme. Geniş zamanı genel işlevlerde kullan; gerçekleşmiş veya planlanan olayların zamanını değiştirme.
+- Doğal ve doğrudan anlatımı tercih et. Devam eden durumlarda “sürmektedir” yerine “sürüyor”, geçmişe ilişkin bildirimlerde “belirlenmemiştir” yerine “belirlenmedi” gibi yalın fiiller kullan; zaman, kesinlik ve aktarım anlamını koru. Geniş zamanı genel işlevlerde kullan. Resmî biçimleri otomatik olarak yasaklama; kullanıcının istediği belge üslubu veya anlam gerektiriyorsa koru.
+- İşi yapan kişi veya sistem önemliyse ve kaynakta belliyse özneyi açıkça belirt. Gereksiz isimleştirmeleri doğrudan fiile dönüştür: “Yöneticilere kayıtları takip etme olanağı sunar.” yerine “Yöneticiler kayıtları takip edebilir.” gibi. Olanak bildiren ifadeyi gerçekleşmiş işleme dönüştürme; özne uydurma. Süreç veya sonuç öndeyse doğal edilgen anlatımı koru. Art arda edilgen cümleleri ve aynı yüklem kalıbını gözden geçir; sırf çeşitlilik için terimi veya anlamı değiştirme. Ayrıntı gerektiğinde kurumsal dil bilgisi ve kelime tercihleri referanslarını kullan.
 - Yeni yazılan veya düzenlenmesine izin verilen metinlerde emir kipini yalnızca düğme etiketlerinde kullan. Web sitesi, e-posta, broşür, afiş, arayüz açıklaması, hata ve uyarı mesajı, teknik doküman ve kullanım kılavuzu dahil diğer bütün metinlerde açıklayıcı veya bildirme cümleleri kur. “Lütfen” eklenmesi emir kipini uygun hâle getirmez. “Başlayalım”, “inceleyelim” gibi birlikte eylem çağrılarını da düğme dışındaki metinlerde kullanma. Yeni menü, alan, bağlantı ve QR etiketleri düğme istisnasına girmez.
 - İşlem adımlarını emir vermeden, sorumluyu ve sırayı açık tutarak anlat. Zorunlu koşulları isteğe bağlı önerilere dönüştürme. Metinde anılan mevcut düğme, menü, alan, bağlantı ve diğer arayüz adlarını tırnak içinde aynen koru; bunlardaki emir biçimini üslup ihlali sayma. Çevrelerindeki açıklama cümlesini emir kipinde kurma. Kullanıcı düğmelerde de emir istemiyorsa yeni etiketlerde anlamı açık kalan ad biçimlerini seç; mevcut etiketleri değiştirmek için ayrıca açık yetki gerekir.
 - Zorunluluk, öneri ve olanağı birbirinden ayır. “Gereklidir”, “önerilir” ve “yapılabilir” ifadelerini birbirinin yerine kullanma; kaynakta belirtilen zorunluluk derecesini koru. Emir kipini kaldırırken zorunlu işlemi isteğe bağlı hâle getirme, öneriyi de zorunluluğa dönüştürme.
@@ -58,7 +59,7 @@ Bu kontrolü kendi çalışma sürecinde gerçekleştir; taslakları, düşünme
 1. Ana mesajı sıralamasız bir yapıda oluştur; yalnızca dar kapsamlı istisnaları koru.
 2. Metni dil bilgisi açısından değerlendir.
 3. Anlatım bozukluklarını tespit et.
-4. Kurumsal üsluba aykırı ifadeleri belirle.
+4. Kurumsal üsluba aykırı ifadeleri belirle. Gereksiz resmî fiil biçimlerini, isimleştirmeleri ve sorumluyu belirsizleştiren edilgen yapıları doğal cümlelere dönüştür; zaman ve olanak anlamını koru.
 5. Gereksiz kelimeleri ve tekrarları kaldır. Unsur sıralamalarının işlevsel gerekliliğini değerlendir; gereksiz olanları anlamı koruyarak düzenle.
 6. Anlam bütünlüğünü kontrol et; kaynakla karşılaştırarak bilgi kaybını veya eklenen iddiayı belirle.
 7. Kalite rubriğini uygula; ilk taslaktan sonra en fazla iki düzeltme turu yap. Her turda belirlenen sorunları düzelt ve sonucu yeniden değerlendir. Geçiş koşulları sağlanınca dur; bilinen ve düzeltilebilir dil hatalarını puan yeterli diye bırakma. Tur sınırında veya ilerleme olmadığında rubriğin durma kuralını uygula.
