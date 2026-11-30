@@ -31,6 +31,8 @@ Belirli bir markaya veya sektöre bağlı değildir. Hedef kitlenin bilgi düzey
 
 Sıralama kaldırılırken cümle yapısı ağırlaştırılmaz. Üst kavram kısa ve somut tutulur; gerektiğinde bilgi, anlam ilişkisini ve kapsam sınırlarını koruyan iki cümlede anlatılır.
 
+Yüklem tekrarının oluşturduğu tekdüzelik, cümlenin işlevine uygun zaman seçimiyle azaltılır. Genel işlevlerde geniş zaman, devam eden çalışmalarda şimdiki zaman tercih edilir; gerektiğinde doğal isim cümleleri kullanılır. Çeşitlilik uğruna anlam değiştirilmez ve doğal tekrarlar zorunlu olarak kaldırılmaz.
+
 ## Çalışma yöntemi
 
 | Yöntem | Skill içindeki işlevi |

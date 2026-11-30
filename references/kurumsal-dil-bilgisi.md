@@ -163,6 +163,16 @@ Sıralamanın kaldırılması tek başına akıcılık sağlamaz. Yerine gelen �
 
 Edilgen çatıyı yasaklama. “Başvuru henüz onaylanmadı.” gibi sonucu açıkça anlatan cümleler doğaldır. Art arda edilgen cümleler sorumluyu gizliyor veya anlatımı tekdüzeleştiriyorsa uygun olanları etken kur. Her cümleyi “sağlar”, “destekler” ya da “olanak tanır” ile bitirme; yalnızca çeşitlilik sağlamak için gereksiz eş anlamlı sözcükler kullanma.
 
+### Yüklem tekrarı ve cümle ritmi
+
+Ardışık cümlelerde aynı yüklem kalıbının oluşturduğu tekdüzeliği azalt. Zamanı cümlenin işlevine göre seç: genel hizmet özelliklerinde geniş zaman, devam eden hazırlıklarda şimdiki zaman kullan. Uygun bağlamlarda doğal isim cümlelerinden yararlan. Ekleri sırayla değiştirerek yapay çeşitlilik üretme; zaman, anlam ve anlatıcı sesini koru. Doğal tekrarları zorunlu olarak kaldırma; aynı ekin tekrarı tek başına hata değildir. Kaynak belirli bir anı anlatıyorsa sırf ritim için genel işlev anlatımına geçme.
+
+| Bağlam | Tekdüze yapı | Tercih edilen yapı |
+| --- | --- | --- |
+| Genel işleyiş ve devam eden hazırlık | Danışman bütçeye uygun seçenekler sunuyor. Destek hafta içi 09.00–18.00 saatleri arasında veriliyor. Talep panelinin hazırlıkları devam ediyor. | Danışman bütçeye uygun seçenekler sunar. Destek saatleri hafta içi 09.00–18.00 arasındadır. Talep panelinin hazırlıkları devam ediyor. |
+
+İlk cümle sürekli sunulan hizmeti, ikinci cümle destek saatlerini, son cümle ise halen devam eden çalışmayı anlatır. Bu nedenle farklı yüklem biçimleri kullanılması zaman tutarsızlığı değildir. Bu tercihi sıralamadan kaçınma önceliğiyle birlikte uygula; ritim sağlamak için özellik listesi ekleme veya cümleyi ağırlaştırma.
+
 ### Few-shot Prompting — Doğrudan anlatım
 
 **İstek:** Bir eğitim uygulamasının açıklamasını anlamını koruyarak sadeleştir.
@@ -176,6 +186,8 @@ Edilgen çatıyı yasaklama. “Başvuru henüz onaylanmadı.” gibi sonucu aç
 İlk cümlede kaynakta belli olan özne öne çıkarılır ve olanak anlamı korunur. Son cümlede önemli olan ekranın durumudur; doğal edilgen yapı korunur. Fiil biçimlerine ilişkin karşılaştırmalı örnekler kelime tercihleri referansındadır.
 
 ## Son dil kontrolü
+
+- Ardışık yüklemlerin metni tekdüzeleştirip tekdüzeleştirmediğini değerlendir. Zaman seçiminin cümlenin işlevine uygun olduğunu doğrula; sırf çeşitlilik için yapılan değişiklikleri geri al.
 
 - Yeni yazılan metinde düğme etiketleri dışında emir veya birlikte eylem çağrısı kalıp kalmadığını kontrol et; aynen korunan ad ve alıntıları ihlal sayma.
 - Fayda cümlesinin kaynaktaki işlevi ve kapsamı aşıp aşmadığını değerlendir.
