@@ -1,0 +1,4 @@
+interface:
+  display_name: "Türkçe Kurumsal Yazım"
+  short_description: "Sade, tutarlı ve güven veren kurumsal Türkçe"
+  default_prompt: "$turkish-corporate-writing ile bu metni hedef kitleye ve kullanım alanına uygun kurumsal Türkçeyle düzenle."

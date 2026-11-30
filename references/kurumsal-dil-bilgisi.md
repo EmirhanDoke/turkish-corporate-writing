@@ -1,0 +1,152 @@
+# Kurumsal dilin özellikleri ve yazım tarzı
+
+Kurumsal üslup, emir kipinden açıklayıcı anlatıma geçiş, zaman ve çatı seçimi veya fayda odaklı anlatım konusunda ayrıntı gerektiğinde bu dosyayı kullan. Kuralları bütün sektörlere uygula; örneklerin sektörünü yeni metne zorunlu olarak taşıma.
+
+## İçindekiler
+
+- Kurumsal dilin temel özellikleri
+- A. Günlük konuşma dilinden kurumsal anlatıma geçiş
+- B. Emir yerine açıklayıcı ve bildirme temelli anlatım
+- C. Geniş zaman, etken ve edilgen çatı
+- D. Olumsuz anlatım yerine faydayı açıklama
+- E. Abartılı ve kesin ifadelerden kaçınma
+- F. Gereksiz sıralamadan kaçınma
+- Son dil kontrolü
+
+## Kurumsal dilin temel özellikleri
+
+| Özellik | Uygulama |
+| --- | --- |
+| Profesyonellik | Argo, özensiz ve aşırı samimi ifadeler yerine bağlama uygun anlatım kullan. |
+| Anlaşılırlık | Ana bilgiyi açıkça belirt; belirsiz gönderimlerden ve gereksiz karmaşıklıktan kaçın. |
+| Nesnellik | Kişisel övgü ve değerlendirmeler yerine somut bilgileri öne çıkar. |
+| Tutarlılık | Terimleri, hitabı ve anlatıcı sesini metin boyunca tutarlı kullan. |
+| Ölçülülük | Abartılı, baskıcı ve aşırı duygusal söylemlerden kaçın. |
+| Güvenilirlik | Bilgi, kapsam, koşul ve belirsizlikleri koru; dayanağı olmayan vaat ekleme. |
+| Saygınlık | Muhataba saygılı davran; suçlayan veya küçümseyen ifadeler kullanma. |
+| Akıcılık | Doğal cümleler kur; dil bilgisi ve anlam ilişkilerini kontrol et. |
+| Özlülük | Gereksiz kelimeleri ve tekrarları çıkar; gerekli bilgiyi koru. |
+| Olumlu yaklaşım | Doğrulanmış faydayı ve çözümü açıkla; sorunları ve sınırlamaları gizleme. |
+
+Kurumsallığı ağır kelimelerle veya uzun cümlelerle eşitleme. Doğru ve doğal ifadeleri yalnızca daha resmî görünmeleri için değiştirme. Kısa ve orta uzunlukta, amacına uygun cümleleri tercih et.
+
+Aşağıdaki karşılaştırma tabloları, kullanıcının paylaştığı görsellerdeki örnekleri içerir. Bunları anlatım biçimini öğrenmek için kullan; sağ sütundaki cümleleri doğrulanmış ürün bilgisi veya her bağlamda eş anlamlı karşılık sayma. Anlam değişiyorsa kaynağa uygun yeni bir ifade kur.
+
+## A. Günlük konuşma dilinden kurumsal anlatıma geçiş
+
+Özensiz, belirsiz veya fazla gündelik anlatımı daha açık ve profesyonel biçime dönüştür. Anlaşılır günlük sözcükleri bütünüyle dışlama; uygun sözcüğü hedef kitleye ve bağlama göre seç.
+
+| Günlük dil | Kurumsal dil |
+| --- | --- |
+| Kim görevli? | Görevli personel bilgisi |
+| İşler birbirine karışmaz. | İş süreçlerinde düzen sağlanır. |
+| Her şeyi görebilirsiniz. | Tüm süreçler görüntülenebilir. |
+| İşinizi kolaylaştırır. | Operasyonel süreçleri kolaylaştırır. |
+| Kimin ne yaptığı belli olur. | Görev ve sorumluluklar belirginlik kazanır. |
+| Boş yere zaman harcanmaz. | Zaman kaybı azaltılır. |
+
+“Tüm süreçler” ifadesini yalnızca kapsam bunu doğruluyorsa kullan; yetki sınırını kaldırma. “Operasyonel süreçler” hedef kitle için gereksiz derecede teknikse “iş süreçleri” veya kaynaktaki somut işlem adını tercih et. Tamamlanan işlemlerin izlenmesini anlatan bir cümleyi görev dağılımı hakkında bir cümleye dönüştürme.
+
+## B. Emir yerine açıklayıcı ve bildirme temelli anlatım
+
+Okuyucuya emir vermek yerine ürünün ne yaptığını, hangi faydayı sunduğunu, işlemin nasıl gerçekleştiğini veya hangi koşulun gerektiğini açıkla. Yalnızca fiilin ekini değiştirmekle yetinme; cümlenin iletişim amacına uygun yapıyı seç.
+
+**Bu skill'de emir kipi yalnızca düğme etiketlerinde kullanılabilir.** Bu sınırı web sitesi, e-posta, broşür, afiş, arayüz mesajı, teknik doküman ve kullanım kılavuzlarının tamamına uygula. Görselde reklamlar ve kılavuzlar için belirtilen genel istisnayı burada uygulama. “Lütfen” ile yumuşatılan emirleri ve “başlayalım”, “inceleyelim” gibi birlikte eylem çağrılarını düğme dışındaki metne taşıma.
+
+Bu kural yeni yazılan veya düzenlenmesine izin verilen metin içindir. Mevcut düğme, menü, alan, bağlantı ve diğer arayüz adları ile aynen aktarılması istenen alıntıları koru; bunların içindeki emir biçimini ihlal sayma. Örneğin mevcut “Hemen Başla” menüsünü anlatırken adını değiştirme, çevresindeki cümleyi “Kullanıcı ‘Hemen Başla’ menüsünü açar.” biçiminde kur. Bu istisnayı yeni menü veya bağlantı etiketlerinde emir kullanma izni olarak yorumlama.
+
+### Görseldeki karşılaştırmalı örnekler
+
+| Emir kipli anlatım | Kurumsal anlatım |
+| --- | --- |
+| Personelinizi kolayca yönetin. | Personel yönetiminde kolaylık sağlar. |
+| Tüm kayıtlarınızı takip edin. | Tüm kayıtların düzenli takibini sağlar. |
+| Kurumunuzu geleceğe taşıyın. | Kurumların dijital dönüşümünü destekler. |
+| Sistemi hemen keşfedin. | Sisteme ilişkin detaylı bilgiler |
+| Süreçlerinizi kontrol altına alın. | İş süreçlerinin etkin yönetimini destekler. |
+
+“Sisteme ilişkin detaylı bilgiler” ifadesini başlık veya bağlantı etiketi olarak kullan; bunu eksiksiz bir açıklama cümlesi sayma. “Sağlar” ve “destekler” ile kurulan cümlelerde özneyi bağlamdan anlaşılır tut. Dijital dönüşüm veya etkin yönetim gibi genel faydaları, somut işlev biliniyorsa o işlevle açıkla.
+
+### İletişim amacına göre cümle yapısı
+
+| Amaç | Benimsenecek tarz | Örnek |
+| --- | --- | --- |
+| İşlev açıklama | Ürünün veya hizmetin yaptığı işi bildiren etken cümle | Sistem, sipariş durumlarını aynı ekranda gösterir. |
+| Süreç anlatma | İşlemi veya sonucu öne çıkaran bildirme cümlesi | Başvurular tarih sırasına göre listelenir. |
+| Kullanım adımı | Sorumluyu ve işlem sırasını açık tutan geniş zaman | Kullanıcı tarih aralığını seçer. Ardından “Rapor oluştur” düğmesini seçer. |
+| Zorunluluk belirtme | Koşulu açıkça bildiren gereklilik ifadesi | İşlemin tamamlanması için zorunlu alanların doldurulması gerekir. |
+| Öneri belirtme | Öneri olduğunu açık tutan ifade | Düzenli aralıklarla yedek alınması önerilir. |
+| Olanak belirtme | Kullanılabilir bir seçeneği bildiren ifade | Raporlar PDF biçiminde indirilebilir. |
+| E-postada bilgi talebi | Nazik ve açık soru | Görüşmeye uygun olduğunuz zamanı paylaşabilir misiniz? |
+| Başlık veya bağlantı etiketi | Konuyu adlandıran kısa isim öbeği | Ürün bilgileri |
+| Düğme etiketi | Yapılacak işlemi adlandıran kısa emir | Kaydet |
+
+Bu örneklerdeki işlevleri yalnızca kaynak doğruluyorsa kullan. “Gereklidir”, “önerilir” ve “yapılabilir” ifadelerini birbirinin yerine kullanma. Düğme dışındaki metni emir kipinden arındırırken zorunluluğu isteğe bağlı hâle getirme. Mevcut arayüz adlarını tırnak içinde koru; çevresindeki cümleyi bildirme biçiminde kur.
+
+## C. Geniş zaman, etken ve edilgen çatı
+
+Süreklilik ve genel geçerlilik bildiren işlevlerde geniş zamanı tercih et. Gerçekleşmiş bir olayı veya planlanan bir özelliği sırf kurumsal görünmesi için geniş zamana dönüştürme. Zaman seçimi ile etken–edilgen çatı seçimini ayrı değerlendir.
+
+Görseldeki yaygın fiil ve yüklem örnekleri:
+
+- Sağlar.
+- Destekler.
+- Kolaylaştırır.
+- Güçlendirir.
+- İyileştirir.
+- Olanak tanır.
+- Katkı sunar.
+- Takip edilir.
+- Kayıt altına alınır.
+- Yönetilebilir.
+
+**Görseldeki etken anlatım:** Sistem, bakım süreçlerinin düzenli takibini sağlar.
+
+**Edilgen anlatım örneği:** Bakım süreçleri düzenli olarak takip edilir.
+
+Her iki yapıyı da bağlama göre kullan. İşi yapan kişi veya sistem önemliyse etken anlatımı tercih et. Süreç ya da sonuç önemliyse ve sorumlu belirsizleşmiyorsa edilgen anlatımdan yararlan. Her cümleyi edilgenleştirerek veya aynı fiille bitirerek metni mekanik hâle getirme. “Yönetilebilir” ifadesinin olanak bildirdiğini, işlemin kesin olarak yapıldığını söylemediğini dikkate al.
+
+## D. Olumsuz anlatım yerine faydayı açıklama
+
+Olumsuz bir slogan veya mutlak güvence yerine gerçek işlevi ve doğrulanmış faydayı anlat. Olumlu yaklaşımı, gerçek hata veya sınırlamayı saklamak için kullanma.
+
+| Olumsuz anlatım | Fayda odaklı kurumsal anlatım |
+| --- | --- |
+| Kayıtlar kaybolmaz. | Kayıtların sürekliliği korunur. |
+| Personel hata yapmaz. | Personel kaynaklı hata riskleri azaltılır. |
+| Bilgiler birbirine karışmaz. | Bilgi bütünlüğü desteklenir. |
+| Gereksiz iş yükü oluşmaz. | Operasyonel iş yükü azaltılır. |
+| İlaçlar unutulmaz. | İlaç uygulamalarının düzenli takibi desteklenir. |
+| Yönetici kuruma gelmek zorunda kalmaz. | Yönetim süreçlerine uzaktan erişim sağlanır. |
+
+Sağ sütundaki risk azaltma, süreklilik ve iş yükü ifadelerinin de iddia taşıdığını dikkate al. Dayanak yoksa daha yumuşak bir iddia kurmak yerine yalnızca doğrulanmış işlevi belirt. Örneğin kaynak yalnızca kayıtların listelendiğini söylüyorsa kayıp önleme veya süreklilik güvencesi ekleme.
+
+Gerçek durum “Rapor oluşturulamadı.” ise bu bilgiyi koru; olumlu bir başarı mesajına dönüştürme. Henüz sunulmayan özelliklerde geliştirme durumunu anlatırken mevcut kullanılabilirlik sınırını açık bırak.
+
+## E. Abartılı ve kesin ifadelerden kaçınma
+
+Pazarlama metinlerinde de gerçekçi ve ölçülü anlatım kullan. Mutlak üstünlük, hatasızlık veya güvenlik güvencesi ekleme.
+
+| Abartılı anlatım | Kurumsal anlatım |
+| --- | --- |
+| Kusursuz yönetim | Etkin yönetim |
+| Sıfır hata | Hata riskinin azaltılması |
+| Eşsiz bir deneyim | Kullanıcı odaklı bir deneyim |
+| Her soruna çözüm | Kurumsal ihtiyaçlara yönelik çözümler |
+| Mükemmel güvenlik | Veri güvenliğini destekleyen altyapı |
+| Devrim niteliğinde teknoloji | Yenilikçi teknolojik yaklaşım |
+
+Bu karşılıkları otomatik ikame olarak uygulama. “Etkin”, “kullanıcı odaklı” ve “yenilikçi” gibi ifadeleri açıklanmamış övgülere dönüştürme. Güvenlik ve hata riski hakkında dayanağı olmayan iddiaları, yalnızca sözcükleri yumuşatarak koruma. Bilinen özellikleri somut biçimde anlat.
+
+## F. Gereksiz sıralamadan kaçınma
+
+Birden fazla özelliği veya işlevi art arda sayan katalog tarzı anlatımdan kaçın. Anlamı koruyan ortak kavramı, doğrulanmış amacı veya sürecin bütününü esas al. Sırf sıralamayı kaldırmak için “kapsamlı yönetim” gibi belirsiz ifadeler ekleme. Önemli ayrıntılar kayboluyorsa veya kapsamın eksiksiz açıklanması gerekiyorsa sıralamayı koru. Ayrıntılı karar kuralları ve karşılaştırmalı örnekler için ana dosyanın yönlendirdiği sıralama referansını kullan.
+
+## Son dil kontrolü
+
+- Yeni yazılan metinde düğme etiketleri dışında emir veya birlikte eylem çağrısı kalıp kalmadığını kontrol et; aynen korunan ad ve alıntıları ihlal sayma.
+- Fayda cümlesinin kaynaktaki işlevi ve kapsamı aşıp aşmadığını değerlendir.
+- Zorunluluk, öneri, olanak ve zaman bilgisinin korunduğunu doğrula.
+- Etken veya edilgen yapının sorumluyu ve işlemi anlaşılır tuttuğundan emin ol.
+- Gereksiz sıralamayı anlamı koruyarak düzenle; gerekli kapsam listelerinin genelleştirmeyle kaybolmadığını kontrol et.
+- Metni daha kurumsal göstermek için gereksiz sözcük değişikliği yapma; yalnızca gerekli düzeltmeleri uygula.
