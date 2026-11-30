@@ -151,6 +151,16 @@ Sıralamasız anlatım kurulduktan sonra metni doğal fiillerle sadeleştir. Pro
 
 Gereksiz isimleştirmeleri azalt; işlemi bir fiille anlatmak mümkünse “işlemin gerçekleştirilmesinin sağlanması” gibi katmanlı yapılar kurma. Başlıklar, alan adları ve gerekli koşul ifadeleri için isim öbekleri kullanılabilir. Amaç bütün isimleştirmeleri kaldırmak değildir.
 
+Sıralamanın kaldırılması tek başına akıcılık sağlamaz. Yerine gelen üst kavram kısa ve somut olmalı; cümle iç içe nitelemelerle ağırlaşmamalıdır. Gerektiğinde ana bilgiyi ve kapsam koşulunu iki cümlede anlat; aralarındaki ilişkiyi ve sınırlamayı koru. Özellikleri ayrı cümlelerde peş peşe saymayı çözüm olarak kullanma.
+
+### Contrastive Examples — Sıralamasız ama ağır anlatımı sadeleştirme
+
+| Ağır yapı | Tercih edilen yapı |
+| --- | --- |
+| RotaMasa, yalnızca yurt içi iş seyahatlerini kapsayan hizmetiyle çalışanlarınızın seyahat rezervasyonu taleplerini aynı danışman üzerinden yürütür. | RotaMasa, çalışanlarınızın seyahat rezervasyonu taleplerini aynı danışman üzerinden yürütür. Hizmet yalnızca yurt içi iş seyahatlerini kapsar. |
+
+“Hizmetiyle” bağlantısı kaldırılır; kapsam koşulu ayrı cümlede açıkça korunur. Böylece sıralamaya geri dönmeden cümle yapısı sadeleşir. Cümle sayısı sınırı varsa bu bölmeyi metnin bütünü içinde değerlendir; sınırı aşma ve gerekli bilgiyi silme.
+
 Edilgen çatıyı yasaklama. “Başvuru henüz onaylanmadı.” gibi sonucu açıkça anlatan cümleler doğaldır. Art arda edilgen cümleler sorumluyu gizliyor veya anlatımı tekdüzeleştiriyorsa uygun olanları etken kur. Her cümleyi “sağlar”, “destekler” ya da “olanak tanır” ile bitirme; yalnızca çeşitlilik sağlamak için gereksiz eş anlamlı sözcükler kullanma.
 
 ### Few-shot Prompting — Doğrudan anlatım

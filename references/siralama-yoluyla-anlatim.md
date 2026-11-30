@@ -30,6 +30,7 @@ Bu kuralı her virgülü, “ve” bağlacını veya iki ilişkili kavramı otom
 - İşlevleri ayrı ayrı belirtmek yerine ortak amaçlarını, sağladıkları doğrulanmış faydayı veya ortaya çıkardıkları sonucu açıkla.
 - Sıralamanın kaldırılması nedeniyle bilgi kaybına, anlam değişikliğine veya aşırı genellemeye yol açma.
 - Akıcılığı artırırken açıklığı ve anlaşılabilirliği koru.
+- Sıralamanın yerine kısa ve somut bir üst kavram koy; uzun isim tamlamaları ve iç içe nitelemelerle cümleyi ağırlaştırma. Gerektiğinde ana bilgiyle kapsam koşulunu anlam ilişkisi açık kalan iki cümlede anlat. Unsurları ayrı cümlelerde saymak bu ilkeyi karşılamaz.
 - Sıralamayı yalnızca kapsamın açık ve eksiksiz belirtilmesinin gerekli olduğu durumlarda kullan.
 - Sıralamadan kaçınmak için gereksiz soyut ifadeler, kurumsal klişeler veya anlamı belirsiz kavramlar kullanma.
 - Üst kavramın kapsamını kaynakla karşılaştır. Sınırlı özellikleri “tüm süreçler” biçiminde genişletme; kaynaktaki “saklama”, “ilişkilendirme”, “takip” veya “yönetim” işlemlerini birbirinin yerine geçirme.
@@ -214,6 +215,7 @@ Metni oluşturduktan veya düzenledikten sonra şu sorularla değerlendir:
 - Cümlede gereksiz bir unsur veya işlev sıralaması bulunuyor mu?
 - Sıralanan unsurlar ortak bir kavram altında ifade edilebilir mi?
 - Anlatım daha doğal ve akıcı hâle getirilebilir mi?
+- Sıralama kalkarken yerine ağır bir tamlama veya iç içe cümle yapısı gelmiş mi? Üst kavram kısa ve somut mu; bilgi anlamı korunarak iki cümleye bölünebilir mi?
 - Alternatif anlatım özgün anlamı ve kapsamı koruyor mu?
 - Genelleştirme nedeniyle önemli bir bilgi kaybolmuş mu?
 - Gereksiz soyutlaştırma veya kurumsal klişe kullanılmış mı?

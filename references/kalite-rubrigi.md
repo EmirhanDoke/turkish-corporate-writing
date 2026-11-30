@@ -46,6 +46,8 @@ Metni ancak aşağıdaki koşulların tamamı sağlandığında sun:
 
 ## Düzeltme döngüsü
 
+Sıralamanın kaldırılmış olmasını tek başına yeterli sayma. Yerine gereksiz uzun isim tamlamaları veya iç içe nitelemeler gelmişse özlülük ve akıcılık ölçütünün 4 puan koşulu sağlanmaz. Üst kavramı kısa ve somut tut; gerekirse anlam ilişkisini ve kapsam koşullarını koruyarak cümleyi böl. Kullanıcının cümle sayısı sınırını koru; özellikleri ayrı cümlelerde sıralayarak kuralı aşma.
+
 İlk olarak sıralama içeren anlatımı ortak kavramla yeniden kur. Ayrıntıların başka yerde gösterilmiş olmasını şart koşma. Kaynakta sayılan adların üst kavram altında toplanmasını bilgi kaybıyla karıştırma; gerçek kapsam değişikliği ve koşul kaybını kontrol et. Dar istisnayı yalnızca açık liste talebi veya somut gereklilik için uygula. Bu karar kendi başına kullanıcıya soru sorma gerekçesi değildir.
 
 Ardından üslubu somut olarak kontrol et: Devam eden durum doğal bir şimdiki zamanla anlatılabilir mi? İsimleştirme yerine doğrudan fiil kullanılabilir mi? Kaynakta bilinen sorumlu görünür mü? Art arda edilgen cümleler anlamayı zorlaştırıyor mu? Düzenlemede zaman, kesinlik ve olanak korunmuş mu? Olağan tanıtımda “sürmektedir / sunulmamıştır / belirlenmemiştir” zinciri gerekçesiz bırakılmışsa üsluba 2 puan ver ve düzelt; doğal edilgen kullanımı veya anlamın gerektirdiği resmî biçimi tek başına hata sayma. Bu kontrol sıralamadan kaçınma önceliğini değiştirmez.

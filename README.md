@@ -29,6 +29,8 @@ Belirli bir markaya veya sektöre bağlı değildir. Hedef kitlenin bilgi düzey
 
 **Doğal üslup:** Gereksiz resmî fiil biçimleri ve dolaylı isimleştirmeler sadeleştirilir. “Çalışmalar sürmektedir” yerine “Çalışmalar sürüyor” gibi doğal ifadeler tercih edilir. İşi yapan önemliyse ve kaynakta belliyse özne açıkça belirtilir; doğal edilgen anlatım korunur. Sadeleştirme sırasında zaman ve olanak anlamı değişmez. Bu özellikler son kalite kontrolünde de değerlendirilir.
 
+Sıralama kaldırılırken cümle yapısı ağırlaştırılmaz. Üst kavram kısa ve somut tutulur; gerektiğinde bilgi, anlam ilişkisini ve kapsam sınırlarını koruyan iki cümlede anlatılır.
+
 ## Çalışma yöntemi
 
 | Yöntem | Skill içindeki işlevi |
