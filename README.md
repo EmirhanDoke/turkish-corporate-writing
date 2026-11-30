@@ -77,6 +77,14 @@ Metin: [Düzenlenecek açıklama]
 
 Varsayılan çıktı, yalnızca nihai metindir. Kullanıcı istemedikçe alternatif sürümler ve değerlendirme puanları gösterilmez. Doğruluğu etkileyen eksik bilgi varsa gerekli kısa soru sorulur. Taslak talebinde görünür yer tutucular kullanılabilir.
 
+## Öncesi ve sonrası — Tanıtım metni örneği
+
+Aynı tanıtım isteği iki bağımsız ajana verildi. “Öncesi” skill kullanılmadan, “Sonrası” skill kullanılarak üretilen metni gösterir. Metinler test çıktılarından değiştirilmeden aktarılmıştır.
+
+| Öncesi — Skill kullanılmadan | Sonrası — Skill kullanılarak |
+| --- | --- |
+| RotaMasa, çalışanlarının yurt içi iş seyahatlerini düzenleyen şirket yöneticilerine danışman desteği sunar. Uçak bileti, otel rezervasyonu ve havalimanı transferi talepleriniz aynı danışman üzerinden yürütülür. Danışmanınız, şirketinizin belirttiği bütçeye uygun seçenekleri değerlendirmenize sunar. Rezervasyonlar yalnızca şirketinizin onayının ardından kesinleştirilir. Yalnızca yurt içi seyahatleri kapsayan hizmetimizde, hafta içi 09.00–18.00 saatleri arasında destek alabilirsiniz. Hazırlıkları devam eden çevrim içi talep paneli henüz kullanıma açık değildir ve açılış tarihi belirlenmemiştir. | RotaMasa, yalnızca yurt içi iş seyahatlerini kapsayan hizmetiyle çalışanlarınızın seyahat rezervasyonu taleplerini aynı danışman üzerinden yürütür. Danışmanınız, şirketinizin belirlediği bütçeye uygun seçenekler sunar. Rezervasyonlar, şirketinizin onayından sonra kesinleştirilir. Hafta içi 09.00–18.00 saatleri arasında destek alabilirsiniz. Çevrim içi talep panelinin hazırlıkları devam ediyor. Panel henüz kullanıma açık değil ve açılış tarihi belirlenmedi. |
+
 ## Dosya yapısı
 
 | Dosya | İçerik |
